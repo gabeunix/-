@@ -1,0 +1,26 @@
+[
+    {
+      "id": 1,
+      "date": "March 27",
+      "time": "7:00 PM",
+      "topic": "Book of John - Chapter 1",
+      "location": "WALC 1013",
+      "lead": "Gabriel"
+    },
+    {
+      "id": 2,
+      "date": "April 3",
+      "time": "7:00 PM",
+      "topic": "Book of John - Chapter 2",
+      "location": "WALC 1013",
+      "lead": "Guest Speaker"
+    },
+    {
+      "id": 3,
+      "date": "April 10",
+      "time": "7:00 PM",
+      "topic": "Book of John - Chapter 3",
+      "location": "WALC 1013",
+      "lead": "Gabriel"
+    }
+  ]

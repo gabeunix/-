@@ -1,0 +1,20 @@
+[
+    {
+      "id": 1,
+      "name": "Gabriel",
+      "role": "Group Leader",
+      "bio": "Passionate about building our campus community, studying the Word, and exploring the intersection of faith and technology."
+    },
+    {
+      "id": 2,
+      "name": "Sarah",
+      "role": "Vice President",
+      "bio": "Oversees our weekly event planning and coordinates our community outreach programs across campus."
+    },
+    {
+      "id": 3,
+      "name": "David",
+      "role": "Technical Lead",
+      "bio": "Manages our digital infrastructure, website repository, and the weekly attendance check-in system."
+    }
+  ]
