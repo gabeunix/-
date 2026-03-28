@@ -1,20 +1,20 @@
 [
-    {
-      "id": 1,
-      "name": "Gabriel",
-      "role": "Group Leader",
-      "bio": "Passionate about building our campus community, studying the Word, and exploring the intersection of faith and technology."
-    },
-    {
-      "id": 2,
-      "name": "Sarah",
-      "role": "Vice President",
-      "bio": "Oversees our weekly event planning and coordinates our community outreach programs across campus."
-    },
-    {
-      "id": 3,
-      "name": "David",
-      "role": "Technical Lead",
-      "bio": "Manages our digital infrastructure, website repository, and the weekly attendance check-in system."
-    }
-  ]
+  {
+    "id": 1,
+    "name": "Gabriel",
+    "role": "小组带领人",
+    "bio": "负责统筹每周的主题活动安排，并协调我们在全校范围内的福音外展工作。"
+  },
+  {
+    "id": 2,
+    "name": "李勇斐",
+    "role": "副负责人",
+    "bio": "管理我们的数字基础设施、网站代码仓库以及每周的签到考勤系统。"
+  },
+  {
+    "id": 3,
+    "name": "丁晟立",
+    "role": "PCCF主席",
+    "bio": "热衷于建立校园团契，扎根神的话语，并探索信仰与科技的交汇点。"
+  }
+]

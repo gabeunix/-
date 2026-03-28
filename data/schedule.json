@@ -1,26 +1,26 @@
 [
-    {
-      "id": 1,
-      "date": "March 27",
-      "time": "7:00 PM",
-      "topic": "Book of John - Chapter 1",
-      "location": "WALC 1013",
-      "lead": "Gabriel"
-    },
-    {
-      "id": 2,
-      "date": "April 3",
-      "time": "7:00 PM",
-      "topic": "Book of John - Chapter 2",
-      "location": "WALC 1013",
-      "lead": "Guest Speaker"
-    },
-    {
-      "id": 3,
-      "date": "April 10",
-      "time": "7:00 PM",
-      "topic": "Book of John - Chapter 3",
-      "location": "WALC 1013",
-      "lead": "Gabriel"
-    }
-  ]
+  {
+    "id": 1,
+    "date": "3月27日",
+    "time": "晚上 7:00",
+    "topic": "罗马书 - 第16章查经",
+    "location": "ARMS B071",
+    "lead": "丁晟立"
+  },
+  {
+    "id": 2,
+    "date": "4月3日",
+    "time": "晚上 7:00",
+    "topic": "赞美夜",
+    "location": "教会",
+    "lead": "特邀讲员"
+  },
+  {
+    "id": 3,
+    "date": "4月10日",
+    "time": "晚上 7:00",
+    "topic": "路加福音 - 第16章查经",
+    "location": "ARMS B071",
+    "lead": "Gabriel (王博诚)"
+  }
+]
